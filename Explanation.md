@@ -12,4 +12,4 @@ See "Network Prioritization" - **Lower-tier websites will still work if they don
 
 Anecdotally? Once every few months for the Atlanta area, but I suspect that's a high-cost and highly-provisioned datacenter due to the [amount of people](http://goo.gl/search/population+of+atlanta+metro) it generally has to service.
 
-But there are many datacenters, and some are smaller than others, so depending on the location it could happen very often. Generally, enterprise sites will always get a specific DC unless the DC has a huge issue with power/CPU usage.
+But there are many datacenters, and some are smaller than others, so depending on the location it could happen very often. Generally, enterprise sites will always get the closest DC unless the DC is rerouted or has a huge issue with power/CPU usage.
