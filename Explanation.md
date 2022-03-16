@@ -19,3 +19,17 @@ Cloudflare's direct reason [from their S-1](https://www.sec.gov/Archives/edgar/d
 Anecdotally, only once every few months for the Atlanta area; but I suspect that's a high-cost and highly-provisioned datacenter due to the [amount of people](http://goo.gl/search/population+of+atlanta+metro) it generally has to service.
 
 There are many datacenters, and some are smaller than others, so depending on your location it might happen very often. Generally, enterprise sites will always get the closest DC unless the DC is rerouted.
+
+#
+
+#
+
+#
+
+#
+
+#
+
+#
+
+#
