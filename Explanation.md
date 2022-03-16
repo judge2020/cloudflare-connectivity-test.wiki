@@ -8,6 +8,12 @@ See this graphic from page 79 of the Cloudflare S-1:
 
 See "Network Prioritization" - **Lower-tier websites will still work if they don't pay**, but the latency might be higher for some visitors if their closest datacenter is experiencing high load and CF has to divert traffic.
 
+### Why is there a free tier in the first place?
+
+Cloudflare's direct reason [from their S-1](https://www.sec.gov/Archives/edgar/data/1477333/000119312519222176/d735023ds1.htm#:~:text=Key%20elements%20of%20our%20business%20model%20include%3A):
+
+> Free customer base—Free customers are an important part of our business. These customers sign up for our service through our self-serve portal and are typically individual developers, early stage startups, hobbyists, and other users. Our free customers create scale, serve as efficient brand marketing, and help us attract developers, customers, and potential employees. These free customers expose us to diverse traffic, threats, and problems, often allowing us to see potential security, performance, and reliability issues at the earliest stage. This knowledge allows us to improve our products and deliver more effective solutions to our paid customers. In addition, the added scale and diversity of this traffic makes us valuable to a diverse set of global ISPs, improving the breadth and economic terms of our interconnections, bandwidth costs, and co-location expenses. Finally, the enthusiastic engagement of our free customer base represents a “virtual quality assurance” function that allows us to maintain a high rate of product innovation, while ensuring products are extensively tested in real world environments before they are deployed to enterprise customers.
+
 ### How often does this happen?
 
 Anecdotally, only once every few months for the Atlanta area; but I suspect that's a high-cost and highly-provisioned datacenter due to the [amount of people](http://goo.gl/search/population+of+atlanta+metro) it generally has to service.
