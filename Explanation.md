@@ -4,7 +4,7 @@ Cloudflare's service still runs on real hardware that can only process so many r
 
 See this graphic from page 79 of the Cloudflare S-1:
 
-![](https://aws1.discourse-cdn.com/cloudflare/original/3X/3/8/3883ab1b313429e8be0923c2b89708759a572b45.png)
+![](https://www.sec.gov/Archives/edgar/data/1477333/000119312519222176/g735023g16s02.jpg)
 
 See "Network Prioritization" - **Lower-tier websites will still work if they don't pay**, but the latency might be higher for some visitors if their closest datacenter is experiencing high load and CF has to divert traffic.
 
